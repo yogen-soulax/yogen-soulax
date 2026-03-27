@@ -5,7 +5,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/oraclebrain/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=ASSOCIATE%20AI%2FML%20ENGINEER;WORKING%20AT%20SOULAX%20SOFTWARE;ARTIFICIAL%20INTELLIGENCE%20(AI);1%20YEAR%20OF%20AI%2FML%20EXPERIENCE;ALWAYS%20LEARNING%20NEW%20THINGS&font=fira%20Code&center=true&width=440&height=35&color=20C20E&vCenter=true&pause=1000&size=22" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=ASSOCIATE%20AI%2FML%20ENGINEER;WORKING%20AT%20SOULAX%20SOFTWARE%20PVT%20LTD;ARTIFICIAL%20INTELLIGENCE%20(AI);1%20YEAR%20OF%20AI%2FML%20EXPERIENCE;ALWAYS%20LEARNING%20NEW%20THINGS&font=fira%20Code&center=true&width=440&height=35&color=20C20E&vCenter=true&pause=1000&size=22" />
   </a>
 </p>
 
